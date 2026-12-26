@@ -1,13 +1,18 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 
+#include <QApplication>
 #include <QCoreApplication>
 #include <QKeySequence>
 #include <QMainWindow>
 #include <QMdiArea>
 #include <QMdiSubWindow>
 #include <QMenuBar>
+#include <QMetaObject>
 #include <QTextEdit>
+#include <QWidget>
+
+#include "designatorwindow.h"
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -38,5 +43,7 @@ private:
     QTextEdit *activeEditor() const;
     void addEditMenu();
     void addDataMenu();
+
+    void openIcaoDesignatorWindow();
 };
 #endif // MAINWINDOW_H

@@ -2,6 +2,49 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ja_JP">
 <context>
+    <name>KMDesignatorWindow</name>
+    <message>
+        <location filename="designatorwindow.ui" line="14"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="111"/>
+        <source>Dialog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.ui" line="33"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="112"/>
+        <source>Search Query</source>
+        <translation>クエリ</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.ui" line="46"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="113"/>
+        <source>Query Type</source>
+        <translation>クエリの種類</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.ui" line="53"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="114"/>
+        <source>Go</source>
+        <translation>検索</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.ui" line="100"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="115"/>
+        <source>New</source>
+        <translation>新規</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.ui" line="110"/>
+        <source>Edit</source>
+        <translation>編集</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.ui" line="120"/>
+        <source>Delete</source>
+        <translation>削除</translation>
+    </message>
+</context>
+<context>
     <name>Kamotsu</name>
     <message>
         <location filename="main.cpp" line="16"/>
@@ -71,6 +114,14 @@
     <message>
         <location filename="mainwindow.cpp" line="72"/>
         <source>&amp;ICAO Designators</source>
+        <translation>ICAO機種コード</translation>
+    </message>
+</context>
+<context>
+    <name>Kamotsu Window Titles</name>
+    <message>
+        <location filename="designatorwindow.cpp" line="9"/>
+        <source>ICAO Designators</source>
         <translation>ICAO機種コード</translation>
     </message>
 </context>

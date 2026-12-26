@@ -68,42 +68,51 @@ void KMMainWindow::addDataMenu()
     QMenu *dataMenu = this->menuBar()->addMenu(
         QCoreApplication::translate("Kamotsu Menus", "&Data"));
 
-    QAction *icaoCodes = dataMenu->addAction(
+    QAction *icaoCodesAction = dataMenu->addAction(
         QCoreApplication::translate("Kamotsu Menus", "&ICAO Designators"));
+    connect(icaoCodesAction, &QAction::triggered, this, &KMMainWindow::openIcaoDesignatorWindow);
+}
+
+void KMMainWindow::openIcaoDesignatorWindow()
+{
+    KMDesignatorWindow *dw = new KMDesignatorWindow(this);
+    QMdiSubWindow *dwSubWindow = mdiArea->addSubWindow(dw);
+    dwSubWindow->setAttribute(Qt::WA_DeleteOnClose);
+    dw->show();
 }
 
 void KMMainWindow::undo()
 {
-    if (auto *editor = activeEditor()) {
-        editor->undo();
+    if (QWidget *w = QApplication::focusWidget()) {
+        QMetaObject::invokeMethod(w, "undo");
     }
 }
 
 void KMMainWindow::redo()
 {
-    if (auto *editor = activeEditor()) {
-        editor->redo();
+    if (QWidget *w = QApplication::focusWidget()) {
+        QMetaObject::invokeMethod(w, "redo");
     }
 }
 
 void KMMainWindow::cut()
 {
-    if (auto *editor = activeEditor()) {
-        editor->cut();
+    if (QWidget *w = QApplication::focusWidget()) {
+        QMetaObject::invokeMethod(w, "cut");
     }
 }
 
 void KMMainWindow::copy()
 {
-    if (auto *editor = activeEditor()) {
-        editor->copy();
+    if (QWidget *w = QApplication::focusWidget()) {
+        QMetaObject::invokeMethod(w, "copy");
     }
 }
 
 void KMMainWindow::paste()
 {
-    if (auto *editor = activeEditor()) {
-        editor->paste();
+    if (QWidget *w = QApplication::focusWidget()) {
+        QMetaObject::invokeMethod(w, "paste");
     }
 }
 
