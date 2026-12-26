@@ -2,8 +2,10 @@
 #define MAINWINDOW_H
 
 #include <QCoreApplication>
+#include <QKeySequence>
 #include <QMainWindow>
 #include <QMdiArea>
+#include <QMenuBar>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -22,5 +24,7 @@ public:
 private:
     Ui::KMMainWindow *ui;
     QMdiArea *mdiArea;
+
+    void createMenu();
 };
 #endif // MAINWINDOW_H
