@@ -11,6 +11,10 @@ int main(int argc, char *argv[])
     QApplication a(argc, argv);
     QCoreApplication::setApplicationName("Kamotsu");
 
+    QCoreApplication::setOrganizationName("Madison Wass");
+    QCoreApplication::setOrganizationDomain("maddiekaze.dev");
+    QCoreApplication::setApplicationName(QCoreApplication::translate("Kamotsu", "Kamotsu"));
+
     QTranslator translator;
     if (translator.load(QLocale(), "Kamotsu", "_", ":/i18n")) {
         a.installTranslator(&translator);

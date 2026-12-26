@@ -5,7 +5,9 @@
 #include <QKeySequence>
 #include <QMainWindow>
 #include <QMdiArea>
+#include <QMdiSubWindow>
 #include <QMenuBar>
+#include <QTextEdit>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -26,5 +28,11 @@ private:
     QMdiArea *mdiArea;
 
     void createMenu();
+
+    void cut();
+    void copy();
+    void paste();
+
+    QTextEdit *activeEditor() const;
 };
 #endif // MAINWINDOW_H
