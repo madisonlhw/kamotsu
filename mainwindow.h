@@ -37,5 +37,6 @@ private:
 
     QTextEdit *activeEditor() const;
     void addEditMenu();
+    void addDataMenu();
 };
 #endif // MAINWINDOW_H

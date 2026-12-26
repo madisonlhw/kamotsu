@@ -25,6 +25,7 @@ void KMMainWindow::createMenu()
     connect(exitAction, &QAction::triggered, this, &QWidget::close);
 
     addEditMenu();
+    addDataMenu();
 }
 
 void KMMainWindow::addEditMenu()
@@ -54,6 +55,21 @@ void KMMainWindow::addEditMenu()
         QCoreApplication::translate("Kamotsu Menus", "&Paste"));
     pasteAction->setShortcut(QKeySequence::Paste);
     connect(pasteAction, &QAction::triggered, this, &KMMainWindow::paste);
+
+    editMenu->addSeparator();
+
+    QAction *settingsAction = editMenu->addAction(
+        QCoreApplication::translate("Kamotsu Menus", "&Settings"));
+    settingsAction->setShortcut(QKeySequence::Preferences);
+}
+
+void KMMainWindow::addDataMenu()
+{
+    QMenu *dataMenu = this->menuBar()->addMenu(
+        QCoreApplication::translate("Kamotsu Menus", "&Data"));
+
+    QAction *icaoCodes = dataMenu->addAction(
+        QCoreApplication::translate("Kamotsu Menus", "&ICAO Designators"));
 }
 
 void KMMainWindow::undo()
