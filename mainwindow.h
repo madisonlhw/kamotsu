@@ -29,10 +29,13 @@ private:
 
     void createMenu();
 
+    void undo();
+    void redo();
     void cut();
     void copy();
     void paste();
 
     QTextEdit *activeEditor() const;
+    void addEditMenu();
 };
 #endif // MAINWINDOW_H

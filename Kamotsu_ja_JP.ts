@@ -29,22 +29,32 @@
         <translation>終了</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="28"/>
+        <location filename="mainwindow.cpp" line="33"/>
         <source>&amp;Edit</source>
         <translation>編集</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="30"/>
+        <location filename="mainwindow.cpp" line="35"/>
+        <source>&amp;Undo</source>
+        <translation>元に戻す</translation>
+    </message>
+    <message>
+        <location filename="mainwindow.cpp" line="39"/>
+        <source>&amp;Redo</source>
+        <translation>やり直し</translation>
+    </message>
+    <message>
+        <location filename="mainwindow.cpp" line="45"/>
         <source>Cu&amp;t</source>
         <translation>切り取り</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="34"/>
+        <location filename="mainwindow.cpp" line="49"/>
         <source>&amp;Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="39"/>
+        <location filename="mainwindow.cpp" line="54"/>
         <source>&amp;Paste</source>
         <translation>貼り付け</translation>
     </message>

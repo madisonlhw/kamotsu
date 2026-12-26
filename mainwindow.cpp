@@ -24,8 +24,23 @@ void KMMainWindow::createMenu()
     exitAction->setShortcut(QKeySequence::Quit);
     connect(exitAction, &QAction::triggered, this, &QWidget::close);
 
+    addEditMenu();
+}
+
+void KMMainWindow::addEditMenu()
+{
     QMenu *editMenu = this->menuBar()->addMenu(
         QCoreApplication::translate("Kamotsu Menus", "&Edit"));
+
+    QAction *undoAction = editMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "&Undo"));
+    undoAction->setShortcut(QKeySequence::Undo);
+    connect(undoAction, &QAction::triggered, this, &KMMainWindow::undo);
+
+    QAction *redoAction = editMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "&Redo"));
+    redoAction->setShortcut(QKeySequence::Redo);
+    connect(redoAction, &QAction::triggered, this, &KMMainWindow::redo);
+
+    editMenu->addSeparator();
 
     QAction *cutAction = editMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "Cu&t"));
     cutAction->setShortcut(QKeySequence::Cut);
@@ -39,6 +54,20 @@ void KMMainWindow::createMenu()
         QCoreApplication::translate("Kamotsu Menus", "&Paste"));
     pasteAction->setShortcut(QKeySequence::Paste);
     connect(pasteAction, &QAction::triggered, this, &KMMainWindow::paste);
+}
+
+void KMMainWindow::undo()
+{
+    if (auto *editor = activeEditor()) {
+        editor->undo();
+    }
+}
+
+void KMMainWindow::redo()
+{
+    if (auto *editor = activeEditor()) {
+        editor->redo();
+    }
 }
 
 void KMMainWindow::cut()
