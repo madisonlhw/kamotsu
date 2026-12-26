@@ -2,20 +2,16 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ja_JP">
 <context>
-    <name>KMMainWindow</name>
-    <message>
-        <location filename="mainwindow.ui" line="14"/>
-        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_mainwindow.h" line="50"/>
-        <source>KMMainWindow</source>
-        <translation>メイン・ウィンドウ</translation>
-    </message>
-</context>
-<context>
     <name>Kamotsu</name>
     <message>
         <location filename="main.cpp" line="19"/>
-        <source>KMName</source>
+        <source>Kamotsu</source>
         <translation>貨物</translation>
+    </message>
+    <message>
+        <location filename="mainwindow.cpp" line="6"/>
+        <source>Main Window</source>
+        <translation>メイン・ウィンドウ</translation>
     </message>
 </context>
 </TS>

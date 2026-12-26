@@ -1,7 +1,9 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 
+#include <QCoreApplication>
 #include <QMainWindow>
+#include <QMdiArea>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -19,5 +21,6 @@ public:
 
 private:
     Ui::KMMainWindow *ui;
+    QMdiArea *mdiArea;
 };
 #endif // MAINWINDOW_H

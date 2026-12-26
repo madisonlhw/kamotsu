@@ -10,7 +10,6 @@ qt_add_executable(Kamotsu
     main.cpp
     mainwindow.cpp
     mainwindow.h
-    mainwindow.ui
     README.md
 )
 
