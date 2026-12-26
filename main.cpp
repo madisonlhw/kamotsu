@@ -16,7 +16,7 @@ int main(int argc, char *argv[])
         a.installTranslator(&translator);
     }
 
-    QGuiApplication::setApplicationDisplayName(QObject::tr("KamotsuName", "Kamotsu"));
+    QGuiApplication::setApplicationDisplayName(QCoreApplication::translate("Kamotsu", "KMName"));
 
     KMMainWindow w;
     w.show();

@@ -11,7 +11,10 @@ qt_add_executable(Kamotsu
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    README.md
 )
+
+qt_add_translations(Kamotsu TS_FILES Kamotsu_ja_JP.ts)
 
 qt_add_translations(
     TARGETS Kamotsu
