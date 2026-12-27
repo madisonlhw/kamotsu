@@ -106,7 +106,7 @@ void KMMainWindow::openIcaoDesignatorWindow()
     QMdiSubWindow *dvSubWindow = mdiArea->addSubWindow(dv);
     dvSubWindow->setAttribute(Qt::WA_DeleteOnClose);
     dvSubWindow->setMinimumHeight(600);
-    dvSubWindow->setMinimumWidth(800);
+    dvSubWindow->setMinimumWidth(1024);
     dv->show();
 }
 

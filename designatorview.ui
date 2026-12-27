@@ -29,6 +29,9 @@
            <height>30</height>
           </size>
          </property>
+         <property name="acceptRichText">
+          <bool>false</bool>
+         </property>
          <property name="placeholderText">
           <string>Query</string>
          </property>
@@ -135,7 +138,11 @@
     </layout>
    </item>
    <item row="1" column="0">
-    <widget class="QTableView" name="designatorTableView"/>
+    <widget class="QTableView" name="designatorTableView">
+     <property name="sortingEnabled">
+      <bool>true</bool>
+     </property>
+    </widget>
    </item>
   </layout>
  </widget>
