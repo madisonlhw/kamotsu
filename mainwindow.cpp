@@ -81,6 +81,13 @@ void KMMainWindow::addToolsMenu()
 {
     QMenu *toolsMenu = this->menuBar()->addMenu(
         QCoreApplication::translate("Kamotsu Menus", "&Tools"));
+
+    QAction *icaoDocsAction = toolsMenu->addAction(
+        QCoreApplication::translate("Kamotsu Menus", "&ICAO 8643"));
+    connect(icaoDocsAction, &QAction::triggered, this, [this] {
+        QDesktopServices::openUrl(QUrl(
+            "https://www.icao.int/operational-safety/doc-8643-aircraft-type-designators/search"));
+    });
 }
 
 void KMMainWindow::addHelpMenu()

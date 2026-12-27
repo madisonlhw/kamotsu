@@ -3,6 +3,7 @@
 
 #include <QApplication>
 #include <QCoreApplication>
+#include <QDesktopServices>
 #include <QKeySequence>
 #include <QMainWindow>
 #include <QMdiArea>
