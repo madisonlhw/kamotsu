@@ -1,4 +1,5 @@
 #include "mainwindow.h"
+#include "designatorwindow.h"
 
 KMMainWindow::KMMainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -114,12 +115,4 @@ void KMMainWindow::paste()
     if (QWidget *w = QApplication::focusWidget()) {
         QMetaObject::invokeMethod(w, "paste");
     }
-}
-
-QTextEdit *KMMainWindow::activeEditor() const
-{
-    if (QMdiSubWindow *activeSubWindow = mdiArea->activeSubWindow()) {
-        return qobject_cast<QTextEdit *>(activeSubWindow->widget());
-    }
-    return nullptr;
 }

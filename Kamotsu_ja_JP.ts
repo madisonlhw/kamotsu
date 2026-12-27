@@ -2,46 +2,76 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ja_JP">
 <context>
+    <name>ICAO Designator Search Query Types</name>
+    <message>
+        <location filename="designatorwindow.cpp" line="28"/>
+        <source>ICAO Code</source>
+        <translation>ICAOコード</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.cpp" line="30"/>
+        <source>Manufacturer</source>
+        <translation>製造者</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.cpp" line="32"/>
+        <source>Model</source>
+        <translation>航空機の型式</translation>
+    </message>
+</context>
+<context>
     <name>KMDesignatorWindow</name>
     <message>
         <location filename="designatorwindow.ui" line="14"/>
-        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="111"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="135"/>
         <source>Dialog</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="designatorwindow.ui" line="33"/>
-        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="112"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="136"/>
         <source>Search Query</source>
         <translation>クエリ</translation>
     </message>
     <message>
         <location filename="designatorwindow.ui" line="46"/>
-        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="113"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="137"/>
         <source>Query Type</source>
         <translation>クエリの種類</translation>
     </message>
     <message>
         <location filename="designatorwindow.ui" line="53"/>
-        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="114"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="138"/>
         <source>Go</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location filename="designatorwindow.ui" line="100"/>
-        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="115"/>
+        <location filename="designatorwindow.ui" line="63"/>
+        <source>Reset</source>
+        <translation>リセットする</translation>
+    </message>
+    <message>
+        <location filename="designatorwindow.ui" line="113"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="140"/>
         <source>New</source>
         <translation>新規</translation>
     </message>
     <message>
-        <location filename="designatorwindow.ui" line="110"/>
+        <location filename="designatorwindow.ui" line="123"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="141"/>
         <source>Edit</source>
         <translation>編集</translation>
     </message>
     <message>
-        <location filename="designatorwindow.ui" line="120"/>
+        <location filename="designatorwindow.ui" line="133"/>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="142"/>
         <source>Delete</source>
         <translation>削除</translation>
+    </message>
+    <message>
+        <location filename="build/Desktop_Qt_6_12_1_Debug/Kamotsu_autogen/include/ui_designatorwindow.h" line="139"/>
+        <source>PushButton</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

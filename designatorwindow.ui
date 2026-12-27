@@ -22,7 +22,7 @@
         <enum>QLayout::SizeConstraint::SetFixedSize</enum>
        </property>
        <item>
-        <widget class="QTextEdit" name="searchBox">
+        <widget class="QTextEdit" name="searchTextBox">
          <property name="maximumSize">
           <size>
            <width>16777215</width>
@@ -35,7 +35,7 @@
         </widget>
        </item>
        <item>
-        <widget class="QComboBox" name="queryType">
+        <widget class="QComboBox" name="queryTypeComboBox">
          <property name="minimumSize">
           <size>
            <width>200</width>
@@ -54,6 +54,16 @@
          </property>
          <property name="icon">
           <iconset theme="QIcon::ThemeIcon::SystemSearch"/>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="resetSearchButton">
+         <property name="text">
+          <string>Reset</string>
+         </property>
+         <property name="icon">
+          <iconset theme="QIcon::ThemeIcon::EditUndo"/>
          </property>
         </widget>
        </item>
@@ -85,6 +95,16 @@
      <item>
       <layout class="QHBoxLayout" name="horizontalLayout_5">
        <item>
+        <widget class="QPushButton" name="deleteButton">
+         <property name="text">
+          <string>Delete</string>
+         </property>
+         <property name="icon">
+          <iconset theme="QIcon::ThemeIcon::EditDelete"/>
+         </property>
+        </widget>
+       </item>
+       <item>
         <spacer name="horizontalSpacer_2">
          <property name="orientation">
           <enum>Qt::Orientation::Horizontal</enum>
@@ -98,7 +118,7 @@
         </spacer>
        </item>
        <item>
-        <widget class="QPushButton" name="pushButton">
+        <widget class="QPushButton" name="newButton">
          <property name="text">
           <string>New</string>
          </property>
@@ -108,22 +128,12 @@
         </widget>
        </item>
        <item>
-        <widget class="QPushButton" name="pushButton_2">
+        <widget class="QPushButton" name="editButton">
          <property name="text">
           <string>Edit</string>
          </property>
          <property name="icon">
           <iconset theme="QIcon::ThemeIcon::DocumentOpen"/>
-         </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QPushButton" name="pushButton_3">
-         <property name="text">
-          <string>Delete</string>
-         </property>
-         <property name="icon">
-          <iconset theme="QIcon::ThemeIcon::EditDelete"/>
          </property>
         </widget>
        </item>

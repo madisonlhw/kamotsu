@@ -21,7 +21,23 @@ KMDesignatorWindow::KMDesignatorWindow(QWidget *parent)
     connect(ui->designatorList->selectionModel(),
             &QItemSelectionModel::selectionChanged,
             this,
-            [this] { qDebug() << ui->designatorList->currentIndex().row(); });
+            [this] {
+                if (ui->designatorList->currentIndex().row() != -1) {
+                    ui->editButton->setEnabled(true);
+                    ui->deleteButton->setEnabled(true);
+                }
+            });
+
+    QStringListModel *searchQueryModel = new QStringListModel();
+    QStringList searchQueryModelTypes;
+    searchQueryModelTypes << QCoreApplication::translate("ICAO Designator Search Query Types",
+                                                         "ICAO Code")
+                          << QCoreApplication::translate("ICAO Designator Search Query Types",
+                                                         "Manufacturer")
+                          << QCoreApplication::translate("ICAO Designator Search Query Types",
+                                                         "Model");
+    searchQueryModel->setStringList(searchQueryModelTypes);
+    ui->queryTypeComboBox->setModel(searchQueryModel);
 }
 
 KMDesignatorWindow::~KMDesignatorWindow()

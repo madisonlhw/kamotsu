@@ -19,6 +19,9 @@ public:
     explicit KMDesignatorWindow(QWidget *parent = nullptr);
     ~KMDesignatorWindow();
 
+private slots:
+    void onKMDesignatorWindowRejected();
+
 private:
     Ui::KMDesignatorWindow *ui;
 

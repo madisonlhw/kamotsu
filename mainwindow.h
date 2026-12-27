@@ -12,8 +12,6 @@
 #include <QTextEdit>
 #include <QWidget>
 
-#include "designatorwindow.h"
-
 QT_BEGIN_NAMESPACE
 namespace Ui {
 class KMMainWindow;
@@ -40,7 +38,6 @@ private:
     void copy();
     void paste();
 
-    QTextEdit *activeEditor() const;
     void addEditMenu();
     void addDataMenu();
 
