@@ -40,6 +40,8 @@ private:
 
     void addEditMenu();
     void addDataMenu();
+    void addToolsMenu();
+    void addHelpMenu();
 
     void openIcaoDesignatorWindow();
 };

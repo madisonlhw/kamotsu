@@ -52,12 +52,18 @@
          <property name="text">
           <string>Go</string>
          </property>
+         <property name="icon">
+          <iconset theme="QIcon::ThemeIcon::SystemSearch"/>
+         </property>
         </widget>
        </item>
        <item>
         <widget class="QPushButton" name="queryResetPushButton">
          <property name="text">
           <string>Reset</string>
+         </property>
+         <property name="icon">
+          <iconset theme="QIcon::ThemeIcon::EditUndo"/>
          </property>
         </widget>
        </item>
@@ -88,6 +94,9 @@
        <property name="text">
         <string>Delete</string>
        </property>
+       <property name="icon">
+        <iconset theme="QIcon::ThemeIcon::ListRemove"/>
+       </property>
       </widget>
      </item>
      <item>
@@ -108,12 +117,18 @@
        <property name="text">
         <string>New</string>
        </property>
+       <property name="icon">
+        <iconset theme="QIcon::ThemeIcon::ListAdd"/>
+       </property>
       </widget>
      </item>
      <item>
       <widget class="QPushButton" name="editPushButton">
        <property name="text">
         <string>Edit</string>
+       </property>
+       <property name="icon">
+        <iconset theme="QIcon::ThemeIcon::DocumentOpen"/>
        </property>
       </widget>
      </item>

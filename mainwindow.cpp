@@ -1,4 +1,5 @@
 #include "mainwindow.h"
+#include "aboutview.h"
 #include "designatorview.h"
 
 KMMainWindow::KMMainWindow(QWidget *parent)
@@ -27,6 +28,8 @@ void KMMainWindow::createMenu()
 
     addEditMenu();
     addDataMenu();
+    addToolsMenu();
+    addHelpMenu();
 }
 
 void KMMainWindow::addEditMenu()
@@ -72,6 +75,29 @@ void KMMainWindow::addDataMenu()
     QAction *icaoCodesAction = dataMenu->addAction(
         QCoreApplication::translate("Kamotsu Menus", "&ICAO Designators"));
     connect(icaoCodesAction, &QAction::triggered, this, &KMMainWindow::openIcaoDesignatorWindow);
+}
+
+void KMMainWindow::addToolsMenu()
+{
+    QMenu *toolsMenu = this->menuBar()->addMenu(
+        QCoreApplication::translate("Kamotsu Menus", "&Tools"));
+}
+
+void KMMainWindow::addHelpMenu()
+{
+    QMenu *helpMenu = this->menuBar()->addMenu(
+        QCoreApplication::translate("Kamotsu Menus", "&Help"));
+
+    QAction *aboutAction = helpMenu->addAction(
+        QCoreApplication::translate("Kamotsu Menus", "&About"));
+    connect(aboutAction, &QAction::triggered, this, [this] {
+        KMAboutView *av = new KMAboutView(this);
+        QMdiSubWindow *avSubWindow = mdiArea->addSubWindow(av);
+        avSubWindow->setAttribute(Qt::WA_DeleteOnClose);
+        avSubWindow->setMaximumHeight(300);
+        avSubWindow->setMaximumWidth(600);
+        av->show();
+    });
 }
 
 void KMMainWindow::openIcaoDesignatorWindow()
