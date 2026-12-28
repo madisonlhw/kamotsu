@@ -13,7 +13,6 @@ qt_add_executable(Kamotsu
     README.md
     aboutview.h aboutview.cpp aboutview.ui
     kamotsu.png
-    typedesignatorview.h typedesignatorview.cpp typedesignatorview.ui
 )
 
 qt_add_translations(Kamotsu TS_FILES Kamotsu_ja_JP.ts)
