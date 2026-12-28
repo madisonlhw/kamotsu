@@ -5,6 +5,7 @@ KMMainWindow::KMMainWindow(QWidget *parent)
     : QMainWindow(parent)
 {
     setWindowTitle(QString(tr("Main Window")));
+    this->showMaximized();
 
     mdiArea = new QMdiArea(this);
     mdiArea->setHorizontalScrollBarPolicy(Qt::ScrollBarAsNeeded);
@@ -22,7 +23,15 @@ void KMMainWindow::createMenu()
 
     QAction *exitAction = fileMenu->addAction(QString(tr("E&xit")));
     exitAction->setShortcut(QKeySequence::Quit);
-    connect(exitAction, &QAction::triggered, this, &QWidget::close);
+    connect(exitAction, &QAction::triggered, this, [this] {
+        QMessageBox exitBox(this);
+        exitBox.setText(QString(tr("Are you sure you want to exit?")));
+        exitBox.setStandardButtons(QMessageBox::Yes | QMessageBox::No);
+        exitBox.setDefaultButton(QMessageBox::No);
+        if (exitBox.exec() == QMessageBox::Yes) {
+            exit(0);
+        }
+    });
 
     addEditMenu();
     addDataMenu();
