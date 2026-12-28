@@ -2,6 +2,7 @@
 
 #include <QApplication>
 #include <QCoreApplication>
+#include <QDebug>
 #include <QGuiApplication>
 #include <QLocale>
 #include <QSqlDatabase>
@@ -24,7 +25,11 @@ int main(int argc, char *argv[])
     QGuiApplication::setApplicationDisplayName(QCoreApplication::translate("Kamotsu", "Kamotsu"));
 
     QSqlDatabase db = QSqlDatabase::addDatabase("QSQLITE");
-    db.setDatabaseName("kamotsu.db");
+    if (argc == 2) {
+        db.setDatabaseName(QString(argv[1]));
+    } else {
+        db.setDatabaseName("kamotsu.db");
+    }
     db.open();
 
     KMMainWindow w;

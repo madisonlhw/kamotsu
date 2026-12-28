@@ -35,49 +35,6 @@
     </message>
 </context>
 <context>
-    <name>KMDesignatorWindow</name>
-    <message>
-        <location filename="designatorwindow.ui" line="17"/>
-        <source>Dialog</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="designatorwindow.ui" line="36"/>
-        <source>Search Query</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="designatorwindow.ui" line="49"/>
-        <source>Query Type</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="designatorwindow.ui" line="56"/>
-        <source>Go</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="designatorwindow.ui" line="66"/>
-        <source>Reset</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="designatorwindow.ui" line="103"/>
-        <source>Delete</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="designatorwindow.ui" line="126"/>
-        <source>New</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="designatorwindow.ui" line="136"/>
-        <source>Edit</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>KMMainWindow</name>
     <message>
         <location filename="mainwindow.cpp" line="8"/>
