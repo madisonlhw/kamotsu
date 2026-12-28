@@ -46,6 +46,7 @@ void KMTypeDesignatorView::setupTableModel()
     this->tm = new QSqlTableModel;
     tm->setTable("aircraft_type_codes");
     tm->setEditStrategy(QSqlTableModel::OnRowChange);
+    tm->setSort(1, Qt::SortOrder::AscendingOrder);
     tm->select();
 
     tm->setHeaderData(0, Qt::Horizontal, tr("ID"));

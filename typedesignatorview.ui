@@ -89,7 +89,11 @@
       </layout>
      </item>
      <item>
-      <widget class="QTableView" name="designatorTableView"/>
+      <widget class="QTableView" name="designatorTableView">
+       <property name="sortingEnabled">
+        <bool>true</bool>
+       </property>
+      </widget>
      </item>
      <item>
       <layout class="QHBoxLayout" name="optionsLayout">
