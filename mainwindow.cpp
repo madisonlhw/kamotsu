@@ -1,11 +1,11 @@
 #include "mainwindow.h"
 #include "aboutview.h"
-#include "designatorview.h"
+#include "typedesignatorview.h"
 
 KMMainWindow::KMMainWindow(QWidget *parent)
     : QMainWindow(parent)
 {
-    setWindowTitle(QCoreApplication::translate("Kamotsu", "Main Window"));
+    setWindowTitle(QString(tr("Main Window")));
 
     mdiArea = new QMdiArea(this);
     mdiArea->setHorizontalScrollBarPolicy(Qt::ScrollBarAsNeeded);
@@ -19,10 +19,9 @@ KMMainWindow::~KMMainWindow() {}
 
 void KMMainWindow::createMenu()
 {
-    QMenu *fileMenu = this->menuBar()->addMenu(
-        QCoreApplication::translate("Kamotsu Menus", "&File"));
+    QMenu *fileMenu = this->menuBar()->addMenu(QString(tr("&File")));
 
-    QAction *exitAction = fileMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "E&xit"));
+    QAction *exitAction = fileMenu->addAction(QString(tr("E&xit")));
     exitAction->setShortcut(QKeySequence::Quit);
     connect(exitAction, &QAction::triggered, this, &QWidget::close);
 
@@ -34,56 +33,49 @@ void KMMainWindow::createMenu()
 
 void KMMainWindow::addEditMenu()
 {
-    QMenu *editMenu = this->menuBar()->addMenu(
-        QCoreApplication::translate("Kamotsu Menus", "&Edit"));
+    QMenu *editMenu = this->menuBar()->addMenu(QString(tr("&Edit")));
 
-    QAction *undoAction = editMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "&Undo"));
+    QAction *undoAction = editMenu->addAction(QString(tr("&Undo")));
     undoAction->setShortcut(QKeySequence::Undo);
     connect(undoAction, &QAction::triggered, this, &KMMainWindow::undo);
 
-    QAction *redoAction = editMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "&Redo"));
+    QAction *redoAction = editMenu->addAction(QString(tr("&Redo")));
     redoAction->setShortcut(QKeySequence::Redo);
     connect(redoAction, &QAction::triggered, this, &KMMainWindow::redo);
 
     editMenu->addSeparator();
 
-    QAction *cutAction = editMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "Cu&t"));
+    QAction *cutAction = editMenu->addAction(QString(tr("Cu&t")));
     cutAction->setShortcut(QKeySequence::Cut);
     connect(cutAction, &QAction::triggered, this, &KMMainWindow::cut);
 
-    QAction *copyAction = editMenu->addAction(QCoreApplication::translate("Kamotsu Menus", "&Copy"));
+    QAction *copyAction = editMenu->addAction(QString(tr("&Copy")));
     copyAction->setShortcut(QKeySequence::Copy);
     connect(copyAction, &QAction::triggered, this, &KMMainWindow::copy);
 
-    QAction *pasteAction = editMenu->addAction(
-        QCoreApplication::translate("Kamotsu Menus", "&Paste"));
+    QAction *pasteAction = editMenu->addAction(QString(tr("&Paste")));
     pasteAction->setShortcut(QKeySequence::Paste);
     connect(pasteAction, &QAction::triggered, this, &KMMainWindow::paste);
 
     editMenu->addSeparator();
 
-    QAction *settingsAction = editMenu->addAction(
-        QCoreApplication::translate("Kamotsu Menus", "&Settings"));
+    QAction *settingsAction = editMenu->addAction(QString(tr("&Settings")));
     settingsAction->setShortcut(QKeySequence::Preferences);
 }
 
 void KMMainWindow::addDataMenu()
 {
-    QMenu *dataMenu = this->menuBar()->addMenu(
-        QCoreApplication::translate("Kamotsu Menus", "&Data"));
+    QMenu *dataMenu = this->menuBar()->addMenu(QString(tr("&Data")));
 
-    QAction *icaoCodesAction = dataMenu->addAction(
-        QCoreApplication::translate("Kamotsu Menus", "&ICAO Designators"));
+    QAction *icaoCodesAction = dataMenu->addAction(tr("&ICAO Designators"));
     connect(icaoCodesAction, &QAction::triggered, this, &KMMainWindow::openIcaoDesignatorWindow);
 }
 
 void KMMainWindow::addToolsMenu()
 {
-    QMenu *toolsMenu = this->menuBar()->addMenu(
-        QCoreApplication::translate("Kamotsu Menus", "&Tools"));
+    QMenu *toolsMenu = this->menuBar()->addMenu(QString(tr("&Tools")));
 
-    QAction *icaoDocsAction = toolsMenu->addAction(
-        QCoreApplication::translate("Kamotsu Menus", "&ICAO 8643"));
+    QAction *icaoDocsAction = toolsMenu->addAction(tr("&ICAO 8643"));
     connect(icaoDocsAction, &QAction::triggered, this, [this] {
         QDesktopServices::openUrl(QUrl(
             "https://www.icao.int/operational-safety/doc-8643-aircraft-type-designators/search"));
@@ -92,11 +84,9 @@ void KMMainWindow::addToolsMenu()
 
 void KMMainWindow::addHelpMenu()
 {
-    QMenu *helpMenu = this->menuBar()->addMenu(
-        QCoreApplication::translate("Kamotsu Menus", "&Help"));
+    QMenu *helpMenu = this->menuBar()->addMenu(QString(tr("&Help")));
 
-    QAction *aboutAction = helpMenu->addAction(
-        QCoreApplication::translate("Kamotsu Menus", "&About"));
+    QAction *aboutAction = helpMenu->addAction(QString(tr("&About")));
     connect(aboutAction, &QAction::triggered, this, [this] {
         KMAboutView *av = new KMAboutView(this);
         QMdiSubWindow *avSubWindow = mdiArea->addSubWindow(av);
@@ -109,10 +99,10 @@ void KMMainWindow::addHelpMenu()
 
 void KMMainWindow::openIcaoDesignatorWindow()
 {
-    KMDesignatorView *dv = new KMDesignatorView(this);
+    KMTypeDesignatorView *dv = new KMTypeDesignatorView(this);
     QMdiSubWindow *dvSubWindow = mdiArea->addSubWindow(dv);
     dvSubWindow->setAttribute(Qt::WA_DeleteOnClose);
-    dvSubWindow->setMinimumHeight(600);
+    dvSubWindow->setMinimumHeight(800);
     dvSubWindow->setMinimumWidth(1024);
     dv->show();
 }

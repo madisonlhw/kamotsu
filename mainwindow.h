@@ -11,6 +11,7 @@
 #include <QMenuBar>
 #include <QMetaObject>
 #include <QTextEdit>
+#include <QTranslator>
 #include <QWidget>
 
 QT_BEGIN_NAMESPACE
