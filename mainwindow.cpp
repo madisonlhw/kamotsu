@@ -1,5 +1,6 @@
 #include "mainwindow.h"
 #include "aboutview.h"
+#include "designatorlistview.h"
 
 KMMainWindow::KMMainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -107,12 +108,10 @@ void KMMainWindow::addHelpMenu()
 
 void KMMainWindow::openIcaoDesignatorWindow()
 {
-    // KMTypeDesignatorView *dv = new KMTypeDesignatorView(this);
-    // QMdiSubWindow *dvSubWindow = mdiArea->addSubWindow(dv);
-    // dvSubWindow->setAttribute(Qt::WA_DeleteOnClose);
-    // dvSubWindow->setMinimumHeight(800);
-    // dvSubWindow->setMinimumWidth(1024);
-    // dv->show();
+    KMDesignatorListView *dv = new KMDesignatorListView(this);
+    QMdiSubWindow *dvSubWindow = mdiArea->addSubWindow(dv);
+    dvSubWindow->setAttribute(Qt::WA_DeleteOnClose);
+    dv->show();
 }
 
 void KMMainWindow::undo()
